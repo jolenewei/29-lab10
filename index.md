@@ -8,4 +8,4 @@
 
 ![this is supposed to be a picture of a panda](./panda.png)
  
-** thanks for visiting my website **
+*thanks for visiting my website*
