@@ -6,5 +6,5 @@
 
 #### here is a picture of a panda; 
 
-![this is supposed to be a picture of a panda](./images/panda.png)
+![this is supposed to be a picture of a panda](./panda.png)
  
